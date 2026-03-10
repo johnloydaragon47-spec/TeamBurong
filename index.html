@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced HUMSS Portal | Culture & Society</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4B0082;
+            --accent: #8A2BE2;
+            --text: #2d2d2d;
+            --bg: #fdfbff;
+            --glass: rgba(255, 255, 255, 0.9);
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            overflow-x: hidden;
+            line-height: 1.8;
+        }
+
+        /* Advanced Navigation */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(75, 0, 130, 0.1);
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .nav-btn {
+            background: none;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: var(--primary);
+            cursor: pointer;
+            font-size: 14px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            padding: 5px 10px;
+        }
+
+        .nav-btn.active {
+            border-bottom: 2px solid var(--primary);
+        }
+
+        /* Page Transitions */
+        .page {
+            display: none;
+            padding: 120px 10% 60px;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .page.active { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Content Styling */
+        .hero-section {
+            text-align: center;
+            padding: 100px 0;
+            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), 
+                        url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1350&q=80') center/cover;
+            border-radius: 30px;
+            margin-bottom: 50px;
+        }
+
+        h1, h2 { font-family: 'Playfair Display', serif; color: var(--primary); }
+        h1 { font-size: 56px; margin-bottom: 20px; }
+
+        .content-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .trivia-card {
+            background: #f4f0ff;
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .trivia-card:hover { background: var(--primary); color: white; }
+
+        /* Team Cards */
+        .team-card {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            border: 1px solid #eee;
+        }
+
+        .fb-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 13px;
+        }
+
+        /* Contact Details */
+        .contact-box {
+            background: #1a1a1a;
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <button class="nav-btn active" onclick="showPage('home')">Home</button>
+    <button class="nav-btn" onclick="showPage('trivia')">Insights</button>
+    <button class="nav-btn" onclick="showPage('team')">Researchers</button>
+    <button class="nav-btn" onclick="showPage('contact')">Contact</button>
+</nav>
+
+<div id="home" class="page active">
+    <div class="hero-section">
+        <h1>Understanding the Human Tapestry</h1>
+        <p>A Scholarly Examination of Cultural Dynamics and Social Structures</p>
+    </div>
+    
+    <div class="content-card">
+        <h2>The Interconnectivity of Culture and Society</h2>
+        <p>Within the academic framework of the Humanities and Social Sciences (HUMSS), we recognize that culture and society are not merely separate entities but are deeply intertwined forces that dictate the trajectory of human history. Culture provides the intrinsic set of values, traditions, and symbolic meanings that define our collective identity, while the societal structure provides the functional systems through which these values are expressed and maintained. By engaging with this project, we aim to bridge the gap between abstract sociological theories and the tangible realities of our daily interactions, fostering a deeper appreciation for the diverse community structures that exist within our local context in Iloilo City.</p>
+    </div>
+
+    
+
+    <div class="content-card">
+        <h2>Navigating Change and Continuity</h2>
+        <p>As we move further into the digital age, the tension between preserving ancestral heritage and embracing globalized progress becomes increasingly significant. Our exploration focuses on how societies maintain a sense of continuity through rituals and language, even as they undergo rapid transformation due to technological advancements and political shifts. This academic inquiry is designed to equip students with the critical thinking skills necessary to analyze how power, media, and communication shape the modern world, ensuring that our cultural legacy remains vibrant for the generations of HUMSS students to come.</p>
+    </div>
+</div>
+
+<div id="trivia" class="page">
+    <h2 style="text-align:center; font-size: 40px;">Academic Trivia & Insights</h2>
+    <div class="grid">
+        <div class="trivia-card">
+            <h3>Sociological Perspectives</h3>
+            <p>Did you know that the "Sociological Imagination" is a concept that allows us to see the connection between individual experiences and the wider social forces that shape them? It teaches us that our personal struggles are often linked to larger public issues within the community's structural history.</p>
+        </div>
+        <div class="trivia-card">
+            <h3>The Power of Language</h3>
+            <p>Language is not just a tool for communication but a primary vehicle for cultural transmission. The Sapir-Whorf Hypothesis suggests that the specific language we use influences how we conceptualize reality, meaning our mother tongue shapes our very understanding of time, space, and relationship.</p>
+        </div>
+        <div class="trivia-card">
+            <h3>Cultural Relativism</h3>
+            <p>In the study of HUMSS, we practice cultural relativism—the principle of understanding a person's beliefs and activities through the lens of their own culture rather than judging them by the standards of our own. This promotes global empathy and reduces ethnocentric biases in our society.</p>
+        </div>
+    </div>
+</div>
+
+<div id="team" class="page">
+    <h2 style="text-align:center; font-size: 40px;">The Academic Team</h2>
+    <p style="text-align:center; max-width:700px; margin: 0 auto 50px;">Meet the dedicated students from Grade 12 HUMSS - Section Ruby who have collaborated to synthesize this digital repository of social knowledge.</p>
+    <div class="grid">
+        <div class="team-card">
+            <h3>Frietz Dela Cruz</h3>
+            <p><strong>Lead Researcher</strong><br>18 Years Old | Male<br>Libertad, Lapuz, Iloilo City</p>
+            <p>Focused on the intersection of communal traditions and modern societal evolution.</p>
+            <a href="https://www.facebook.com/profile.php?id=61556661189409" target="_blank" class="fb-link">Visit Profile</a>
+        </div>
+        <div class="team-card">
+            <h3>Mark Eladio Dela Pena</h3>
+            <p><strong>Sociological Analyst</strong><br>17 Years Old | Male<br>Punong, Lapuz, Iloilo City</p>
+            <p>Specialize in the study of institutional systems and their impact on youth development.</p>
+            <a href="https://www.facebook.com/mark.delapena.7315720" target="_blank" class="fb-link">Visit Profile</a>
+        </div>
+        <div class="team-card">
+            <h3>John Loyd Aragon</h3>
+            <p><strong>Cultural Documentarian</strong><br>17 Years Old | Male<br>Alalasan, Lapuz, Iloilo City</p>
+            <p>Dedicated to documenting the shifting paradigms of communication in the digital diaspora.</p>
+            <a href="https://www.facebook.com/johnloyd.aragon.2024" target="_blank" class="fb-link">Visit Profile</a>
+        </div>
+    </div>
+</div>
+
+<div id="contact" class="page">
+    <div class="contact-box">
+        <h2>Gratitude and Inquiries</h2>
+        <p>We extend our sincerest gratitude for your engagement with our academic project. As students of the Humanities and Social Sciences, we believe that dialogue is the cornerstone of a healthy society. Should you wish to discuss our findings further or require collaboration on future sociological studies, please do not hesitate to reach out via our official contact channel below.</p>
+        <div style="margin: 40px 0;">
+            <p style="color: #8A2BE2; font-weight: 600; margin-bottom: 0;">Direct Academic Line:</p>
+            <span style="font-size: 32px; font-weight: 300;">09482325993</span>
+        </div>
+        <p style="font-size: 14px; opacity: 0.7;">Grade 12 HUMSS Section Ruby | Iloilo City, Philippines</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 HUMSS Culture & Society Project. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function showPage(pageId) {
+        // Hide all pages
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(page => page.classList.remove('active'));
+
+        // Remove active class from buttons
+        const buttons = document.querySelectorAll('.nav-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+
+        // Show selected page
+        document.getElementById(pageId).classList.add('active');
+
+        // Highlight active button
+        const activeBtn = Array.from(buttons).find(btn => btn.textContent.toLowerCase().includes(pageId === 'trivia' ? 'insights' : pageId));
+        if(activeBtn) activeBtn.classList.add('active');
+        
+        // Scroll to top
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
